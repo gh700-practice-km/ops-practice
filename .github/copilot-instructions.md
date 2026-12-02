@@ -1,0 +1,4 @@
+- Write in plain, professional language for a non-technical reader.
+- Use tables when comparing options or listing items with dates.
+- Never include real names, contact details, or other personal data.
+- If information is missing, write "TBD" instead of guessing.
